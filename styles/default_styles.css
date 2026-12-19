@@ -1,0 +1,52 @@
+* {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+h1 {
+    margin: 0.5em 5em;
+    text-align: center;
+    font-weight: bolder;
+    font-size: 6em;
+    color: rgb(110, 63, 154);
+    background-color: rgb(221, 255, 255);
+}
+
+h2 {
+    text-align: center;
+    font-weight: bolder;
+    font-size: 3em;
+    color: rgb(21, 51, 96);
+}
+
+p {
+    color: rgb(95, 16, 86);
+    text-align: center;
+    margin: 1em 8em;
+    font-weight: 300;
+    font-size: 1.5em;
+}
+
+.list {
+    text-align: center;
+    font-weight: 500;
+    font-size: 1.5em;
+    list-style-position: inside;
+    color: rgb(38, 59, 34);
+    margin: 1em 12em;
+    outline: auto;
+    outline-color: magenta;
+    outline-style: dashed;
+    background-color: rgb(255, 228, 233);
+}
+
+img {
+    display: block;
+    margin: auto;
+    width: 300px;
+}
+
+footer {
+    text-align: center;
+    font-size: 2em;
+    font-weight: bold;
+}
